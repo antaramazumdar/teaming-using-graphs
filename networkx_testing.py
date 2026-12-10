@@ -45,9 +45,6 @@ print("Nodes:", G.number_of_nodes())
 print("Edges:", G.number_of_edges())
 print("Connected:", nx.is_connected(G))
 
-# ---------------------------------------------------------------------------
-# Find every size-3 clique (triangle)
-# ---------------------------------------------------------------------------
 # enumerate_all_cliques yields cliques in order of increasing size, so we can
 # stop as soon as we pass size 3.
 triangles = []
@@ -62,9 +59,7 @@ print(f"Size-3 cliques: {len(triangles)}")
 for i, t in enumerate(triangles, 1):
     print(f"  T{i}: {t}")
 
-# ---------------------------------------------------------------------------
-# Visualize the triangles
-# ---------------------------------------------------------------------------
+
 from matplotlib.patches import Polygon, Patch
 from matplotlib.lines import Line2D
 
